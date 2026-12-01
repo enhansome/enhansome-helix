@@ -15,7 +15,7 @@ Hoping to keep this list updated as much as possible, any new links through PRs 
 ## Websites
 
 * [Official Website](https://helix-editor.com/)
-* [Github](https://github.com/helix-editor/helix) ⭐ 47,109 | 🐛 1,774 | 🌐 Rust | 📅 2026-11-20
+* [Github](https://github.com/helix-editor/helix) ⭐ 47,135 | 🐛 1,778 | 🌐 Rust | 📅 2026-11-30
 * [Reddit](https://www.reddit.com/r/HelixEditor/)
 * [Matrix](https://matrix.to/#/#helix-community:matrix.org)
 * [Helix Editor Tutorials](https://helix-editor-tutorials.com/)
@@ -67,7 +67,7 @@ Hoping to keep this list updated as much as possible, any new links through PRs 
 ## Configs
 
 * [A Vim-like configuration for Helix](https://github.com/LGUG2Z/helix-vim) ⭐ 1,291 | 🐛 14 | 📅 2024-02-19
-* [Seth Messer](https://github.com/megalithic/dotfiles/blob/212893035be0c45ec057e85fc381fb2df05e8fa9/config/helix/config.toml) ⭐ 229 | 🐛 3 | 🌐 Lua | 📅 2026-11-28
+* [Seth Messer](https://github.com/megalithic/dotfiles/blob/212893035be0c45ec057e85fc381fb2df05e8fa9/config/helix/config.toml) ⭐ 229 | 🐛 3 | 🌐 Lua | 📅 2026-12-01
 * [Andrew Prentice](https://github.com/scalarwaves/dotfiles/blob/main/helix/config.toml) ⭐ 49 | 🐛 0 | 🌐 Lua | 📅 2024-04-19
 * [Kangwook Lee](https://github.com/pbzweihander/.dotfiles/blob/3b62cf14f420358daf7c98533681305d908493a7/home/.config/helix/config.toml) ⚠️ Archived
 * [Alex](https://github.com/ravsii/.helix) ⭐ 11 | 🐛 0 | 📅 2023-07-30
@@ -87,7 +87,7 @@ Hoping to keep this list updated as much as possible, any new links through PRs 
 
 ## Misc
 
-* [Code snippets in your terminal](https://github.com/maaslalani/nap) ⭐ 2,216 | 🐛 17 | 🌐 Go | 📅 2024-05-18
+* [Code snippets in your terminal](https://github.com/maaslalani/nap) ⭐ 2,217 | 🐛 17 | 🌐 Go | 📅 2024-05-18
 * [Helix GPT - Code completion LSP for Helix](https://github.com/leona/helix-gpt) ⚠️ Archived
 * [Helix Shortcut Quiz](https://github.com/tomgroenwoldt/helix-shortcut-quiz) ⭐ 43 | 🐛 6 | 🌐 Rust | 📅 2026-01-21
 * [Helix Editor Playground](https://github.com/tomgroenwoldt/helix-editor-playground) ⭐ 24 | 🐛 0 | 🌐 Rust | 📅 2024-08-18
@@ -99,4 +99,4 @@ Hoping to keep this list updated as much as possible, any new links through PRs 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
